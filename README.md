@@ -1,16 +1,22 @@
-## Hi there 👋
+Hey, I'm Ayush Masih! 👋
 
-<!--
-**ayushhsuya2005-svg/ayushhsuya2005-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Science Engineering Student | 2023–2027
 
-Here are some ideas to get you started:
+🤖 Passionate about AI, Machine Learning & Data Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⚡ Tech Stack
+
+- 🐍 Python
+- 📊 NumPy, Pandas, Matplotlib
+- 🤖 Scikit-learn & TensorFlow
+- 🧠 Machine Learning & Deep Learning
+
+🌱 Exploring
+
+- Artificial Intelligence
+- Data Science
+- Building intelligent solutions
+
+🤝 Let's Connect!
+
+Always curious, always learning, always building. 🚀
